@@ -129,3 +129,28 @@ name {
 span.highlight {
   background-color: #ffffd0;
 }
+
+.workshops summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.workshops summary::-webkit-details-marker {
+  display: none;
+}
+
+.workshops .toggle {
+  color: #1772d0;
+}
+
+.workshops summary:hover .toggle {
+  color: #f09228;
+}
+
+.workshops .toggle::after {
+  content: " \25B8";
+}
+
+.workshops[open] .toggle::after {
+  content: " \25BE";
+}
